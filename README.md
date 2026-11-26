@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Sainadth Pagadala
+# Hi there! 👋 I'm Sainadth
 
 🚀 Passionate about **Systems Engineering, iOS Development, Web Development, and Cloud Computing**
 
