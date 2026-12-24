@@ -3,7 +3,7 @@
 🚀 Passionate about **Systems Engineering, iOS Development, Web Development, and Cloud Computing**
 
 ## 📜 About Me
-- 🎓 **Master's Student** in Computer Science at **Texas A&M University - Corpus Christi** (2025 - 2027)
+- 🎓 **MS in Computer Science**, **Texas A&M University - Corpus Christi** (2025 - 2026)
 - 📱 **iOS Developer** building geospatial applications with SwiftUI and ArcGIS Maps SDK
 - 💻 **Former Systems Engineer** at **Tata Consultancy Services (TCS)** (2021 - 2024)
 - 🔍 Interested in **Operating Systems, Mobile Development, Concurrent Processing, and System Architecture**
