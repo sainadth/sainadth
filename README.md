@@ -10,7 +10,7 @@
 - 🌎 Love working on **low-level programming, device drivers, geospatial tech, and scalable system design**
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pagadala-sainadth/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sainadthpagadala@gmail.com) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-sainadth.com-0a62cf.svg)](https://sainadth.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pagadala-sainadth/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sainadthpagadala@gmail.com) 
 
 # 💻 Tech Stack:
 
