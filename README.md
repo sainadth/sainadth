@@ -17,4 +17,4 @@ I build systems software and Swift SDKs. MS in Computer Science, Texas A&M Unive
 - **Esri**: Software Engineer Intern, ArcGIS Maps SDK for Swift (2026)
 - **Tata Consultancy Services**: Systems Engineer, multithreaded C++ on Linux (2021 - 2024)
 
-**Works with:** Swift, SwiftUI, Swift Concurrency, C++, Python, Linux
+![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat&logo=linux&logoColor=white) ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=flat&logo=arcgis&logoColor=white)
